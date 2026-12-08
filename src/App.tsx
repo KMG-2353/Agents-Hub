@@ -59,7 +59,7 @@ export default function App() {
 						<div className="max-w-[40rem]">
 							<h1 className="display text-[clamp(3.25rem,8.5vw,6rem)]">Agents Hub</h1>
 							<p className="mt-6 max-w-[34rem] text-lg leading-relaxed text-brand-muted sm:text-xl">
-								AI agents for Insurance QA. Test data, Test cases, Page objects, and Accessibility checks, each handled by an agent built for the job.
+								AI agents for Insurance QA. Test data, Test cases, Page objects, Accessibility checks, and Data anonymization, each handled by an agent built for the job.
 							</p>
 							<div className="mt-8 flex items-end justify-between gap-6">
 								<p className="flex items-center gap-3 text-sm font-medium tabular-nums text-brand-ink">
